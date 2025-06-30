@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>音频播放按钮</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 50px;
+      background-color: #f4f4f4;
+    }
+    button {
+      margin: 10px;
+      padding: 15px 30px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      background-color: #6c5ce7;
+      color: white;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #a29bfe;
+    }
+  </style>
+</head>
+<body>
+    <h1>点击播放音频 🎵</h1>
+
+    <button id="btn1" onclick="toggleAudio('audio1', 'btn1')">播放音频 1</button>
+    <button id="btn2" onclick="toggleAudio('audio2', 'btn2')">播放音频 2</button>
+    <button id="btn3" onclick="toggleAudio('audio3', 'btn3')">播放音频 3</button>
+    
+  <!-- 音频标签 -->
+  <audio id="audio1" src="audio/1.mp3"></audio>
+  <audio id="audio2" src="audio/2.mp3"></audio>
+  <audio id="audio3" src="audio/3.mp3"></audio>
+
+  <script>
+    let currentAudio = null;
+    let currentButton = null;
+  
+    function toggleAudio(audioId, buttonId) {
+      const audio = document.getElementById(audioId);
+      const button = document.getElementById(buttonId);
+  
+      // 如果点击的是正在播放的，就暂停
+      if (currentAudio && currentAudio === audio && !audio.paused) {
+        audio.pause();
+        button.textContent = button.textContent.replace("暂停", "播放");
+        currentAudio = null;
+        currentButton = null;
+        return;
+      }
+  
+      // 暂停所有音频并恢复按钮文字
+      document.querySelectorAll("audio").forEach(a => {
+        a.pause();
+        a.currentTime = 0;
+      });
+      document.querySelectorAll("button").forEach(btn => {
+        if (btn.textContent.includes("暂停")) {
+          btn.textContent = btn.textContent.replace("暂停", "播放");
+        }
+      });
+  
+      // 播放当前音频
+      audio.play();
+      button.textContent = button.textContent.replace("播放", "暂停");
+      currentAudio = audio;
+      currentButton = button;
+    }
+  </script>
+  
+
+</body>
+</html>
