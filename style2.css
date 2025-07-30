@@ -17,13 +17,11 @@ body {
 }
 
 #content { /*内容*/
-    display: column; /*弹性布局*/
-    justify-content: center; /*居中*/
-    gap: 1rem; /*间距*/
-    height: 80vh; /*高度*/
-    position: relative; 
-    z-index: 2; 
-    color: white; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center;   
+    justify-content: center; 
+    min-height: 100vh;       
     text-align: center;
 }
 
@@ -52,6 +50,7 @@ h1 {
     color: #000000;
     margin-bottom: 30px;
     font-weight: 400;
+    margin-bottom: 3rem;
 }
 
 .button-grid {
@@ -60,6 +59,7 @@ h1 {
     gap: 40px;
     max-width: 800px;
     margin: 0 auto;
+    margin-top: 50px;
 }
 
 .dialect-btn {
