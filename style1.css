@@ -1,3 +1,4 @@
+/* 欢迎页面 */
 #welcomePage {
     position: fixed;
     top: 0; left: 0;
@@ -112,7 +113,6 @@
     animation: titleFadeIn 1.2s ease-out forwards;
     transform: translateY(10px);
     opacity: 0;
-    border-radius: 10px;
 }
   
 @keyframes titleFadeIn {
@@ -165,6 +165,8 @@ to {
     gap: 3rem; /*间距*/
 }
 
+
+/* 目录 */
 body {
     font-family: sans-serif;
     text-align: center;
@@ -185,3 +187,4 @@ button {
 button:hover {
     background-color: #a29bfe;
 }
+
