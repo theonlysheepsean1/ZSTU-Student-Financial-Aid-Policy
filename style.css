@@ -1,0 +1,187 @@
+#welcomePage {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transition: opacity 0.5s ease;
+    opacity: 1;
+    pointer-events: auto;
+}
+  
+#welcomePage.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.background-pic { /*背景图片*/
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, #d5fc7b, #b2f2e3);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+    filter: brightness(0.8) blur(3px);
+    transition: filter 0.5s ease;
+}
+
+#profile { /*个人信息*/
+    display: flex; /*弹性布局*/
+    justify-content: center; /*居中*/
+    gap: 1rem; /*间距*/
+    height: 80vh; /*高度*/
+    position: relative; 
+    z-index: 2; 
+    color: white; 
+    text-align: center;
+}
+
+.section__container {
+    display: flex;
+    flex-direction: column;      /* 竖直排列 */
+    align-items: center;         /* 水平居中对齐子元素 */
+}
+
+.section__pic-container {
+    display: flex;
+    justify-content: center;       /* 水平居中 */
+    align-items: flex-start;       /* 垂直靠上 */
+    padding-top: 50px;             /* 向下推点距离，调节图片偏上的程度 */
+    height: 300px;                 /* 你可以设容器高度，保证图片不会挤压 */
+    /* 如果你不想固定高度，可以用min-height */
+  }
+  
+.section__pic-container img {
+    width: 230px;                  /* 调节图片宽度 */
+    height: auto;                  /* 高度自动保持比例 */
+    object-fit: contain;           /* 保持图片完整不变形 */
+    opacity: 0;
+    transform: scale(0.8);
+    filter: blur(5px);
+    animation: avatarShow 1s ease-out forwards, avatarFloat 3s ease-in-out infinite;
+    animation-delay: 0.5s;
+}
+
+@keyframes avatarShow {
+    to {
+      opacity: 1;
+      transform: scale(1);
+      filter: blur(0);
+    }
+  }
+  
+@keyframes avatarFloat {
+0%, 100% {
+    transform: translateY(0);
+}
+50% {
+    transform: translateY(-10px);
+}
+}
+
+.section__text {
+    align-self: center;        
+    text-align: center;       
+    margin-top: -10px; /* 原来是10px，可以设为0或负数试试看 */
+}
+
+.section__text__p1 {
+    margin-bottom: 8px;
+}
+
+.section__text__p2 {
+    margin-top: 0;
+}
+
+
+.section__text,
+.section__text * {
+  cursor: default;
+}
+
+.section__text p { /*文本*/
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.4);
+    letter-spacing: 2px;
+    animation: titleFadeIn 1.2s ease-out forwards;
+    transform: translateY(10px);
+    opacity: 0;
+    border-radius: 10px;
+}
+  
+@keyframes titleFadeIn {
+to {
+    opacity: 1;
+    transform: translateY(0);
+}
+}
+  
+
+
+/* BUTTONS */
+
+.btn-container { /*按钮容器*/
+    display: flex; /*弹性布局*/
+    justify-content: center; /*居中*/
+    gap: 1rem; /*间距*/
+}
+
+.btn { /*按钮*/
+    font-weight: 700; /*字体粗细*/
+    font-size:1.1rem;
+    transition: all 300ms ease; /*过渡*/
+    padding: 1rem; /*内边距*/
+    width: 10rem; /*宽度*/
+    border-radius: 2rem; /*圆角*/
+}
+
+.btn-color { /*按钮颜色*/
+    border: rgb(255, 255, 255) 0.1rem solid; /*边框*/
+    color: rgb(203, 230, 189);
+}
+
+.btn-color:hover {
+    cursor: pointer; /*光标*/
+}
+
+.btn-color { /*按钮颜色*/
+    background: rgb(203, 230, 189); /*背景颜色*/
+    border: rgb(255,255,255) 0.1rem solid; /*边框*/
+    color: rgb(79, 79, 79); /*字体颜色*/
+}
+
+.btn-color:hover { /*按钮颜色*/
+    background: rgb(255, 255, 255); /*背景颜色*/
+    color: rgb(0, 0, 0); /*字体颜色*/
+}
+
+.btn-container { /*按钮容器*/
+    gap: 3rem; /*间距*/
+}
+
+body {
+    font-family: sans-serif;
+    text-align: center;
+    padding: 50px;
+    background-color: #f4f4f4;
+}
+button {
+    margin: 10px;
+    padding: 15px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background-color: #6c5ce7;
+    color: white;
+    transition: background-color 0.3s;
+}
+button:hover {
+    background-color: #a29bfe;
+}
