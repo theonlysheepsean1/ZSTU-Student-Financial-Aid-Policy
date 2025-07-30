@@ -54,7 +54,6 @@
     align-items: flex-start;       /* 垂直靠上 */
     padding-top: 50px;             /* 向下推点距离，调节图片偏上的程度 */
     height: 300px;                 /* 你可以设容器高度，保证图片不会挤压 */
-    /* 如果你不想固定高度，可以用min-height */
   }
   
 .section__pic-container img {
@@ -141,10 +140,6 @@ to {
     border-radius: 2rem; /*圆角*/
 }
 
-.btn-color { /*按钮颜色*/
-    border: rgb(255, 255, 255) 0.1rem solid; /*边框*/
-    color: rgb(203, 230, 189);
-}
 
 .btn-color:hover {
     cursor: pointer; /*光标*/
