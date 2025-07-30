@@ -87,7 +87,7 @@
 .section__text {
     align-self: center;        
     text-align: center;       
-    margin-top: -10px; /* 原来是10px，可以设为0或负数试试看 */
+    margin-top: -10px;
 }
 
 .section__text__p1 {
