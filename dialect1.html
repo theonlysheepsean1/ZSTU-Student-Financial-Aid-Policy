@@ -3,22 +3,28 @@
     <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>目录</title>
+    <title>声传乡音，图绘希望-温州话</title>
     <link rel="icon" href="assets/logo.webp" type="image/x-icon" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style3.css">
     </head>
 
     <body>
-        <h1>点击播放音频 🎵</h1>
+        <div class="background-pic">
+		</div>
 
-        <button id="btn1" onclick="toggleAudio('audio1', 'btn1')">播放音频 1</button>
-        <button id="btn2" onclick="toggleAudio('audio2', 'btn2')">播放音频 2</button>
-        <button id="btn3" onclick="toggleAudio('audio3', 'btn3')">播放音频 3</button>
+        <section id="dialect">
+            <h1>温州话</h1>
 
-        <!-- 音频标签 -->
-        <audio id="audio1" src="audio/1.mp3"></audio>
-        <audio id="audio2" src="audio/2.mp3"></audio>
-        <audio id="audio3" src="audio/3.mp3"></audio>
+            <button id="btn1" onclick="toggleAudio('audio1', 'btn1')">播放音频 1</button>
+            <button id="btn2" onclick="toggleAudio('audio2', 'btn2')">播放音频 2</button>
+            <button id="btn3" onclick="toggleAudio('audio3', 'btn3')">播放音频 3</button>
+
+            <!-- 音频标签 -->
+            <audio id="audio1" src="audio/1.mp3"></audio>
+            <audio id="audio2" src="audio/2.mp3"></audio>
+            <audio id="audio3" src="audio/3.mp3"></audio>
+        </section>
+        
 
         <script src="script.js"></script>
 
