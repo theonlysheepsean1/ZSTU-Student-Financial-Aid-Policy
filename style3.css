@@ -34,14 +34,16 @@ h1 {
     font-weight: 900; 
     color: #f8fff0; 
     letter-spacing: 1px; 
+    cursor:default;
 }
 
 .description {
-    font-size: 1.1rem;
+    font-size: 1.3rem;
     color: #000000;
     margin-bottom: 30px;
     font-weight: 400;
     margin-bottom: 3rem;
+    cursor:default;
 }
 
 
@@ -57,6 +59,13 @@ h1 {
 .btn{
     width:auto;
     height:90px;
+    border-radius: 1rem; 
+    background: rgb(223, 241, 214); /*背景颜色*/
+    border: rgb(255,255,255) 0.1rem solid;
+    color: rgb(0, 0, 0); /*字体颜色*/
 }
 
-
+.btn:hover { /*按钮颜色*/
+    background: rgb(255, 255, 255); /*背景颜色*/
+    color: rgb(0, 0, 0); /*字体颜色*/
+}

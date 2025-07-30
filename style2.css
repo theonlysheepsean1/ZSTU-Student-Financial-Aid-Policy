@@ -46,6 +46,7 @@ h1 {
     font-weight: 900; 
     color: #595b57; 
     letter-spacing: 1px; 
+    cursor:default;
 }
     
 .description {
@@ -54,6 +55,7 @@ h1 {
     margin-bottom: 30px;
     font-weight: 400;
     margin-bottom: 3rem;
+    cursor:default;
 }
 
 .button-grid {
