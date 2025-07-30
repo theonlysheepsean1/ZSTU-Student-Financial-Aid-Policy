@@ -15,14 +15,15 @@
         <section id="dialect">
             <h1>温州话</h1>
 
-            <button id="btn1" onclick="toggleAudio('audio1', 'btn1')">播放音频 1</button>
-            <button id="btn2" onclick="toggleAudio('audio2', 'btn2')">播放音频 2</button>
-            <button id="btn3" onclick="toggleAudio('audio3', 'btn3')">播放音频 3</button>
+            <div class="button-grid">
+                <button id="btn1" class="btn" onclick="toggleAudio('audio1', 'btn1')">播放音频 1</button>
+                <button id="btn2" class="btn" onclick="toggleAudio('audio2', 'btn2')">播放音频 2</button>
+                <button id="btn3" class="btn" onclick="toggleAudio('audio3', 'btn3')">播放音频 3</button>
 
-            <!-- 音频标签 -->
-            <audio id="audio1" src="audio/1.mp3"></audio>
-            <audio id="audio2" src="audio/2.mp3"></audio>
-            <audio id="audio3" src="audio/3.mp3"></audio>
+                <audio id="audio1" src="audio/1.mp3"></audio>
+                <audio id="audio2" src="audio/2.mp3"></audio>
+                <audio id="audio3" src="audio/3.mp3"></audio>
+            </div>
         </section>
         
 
