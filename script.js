@@ -63,3 +63,4 @@ if (welcomeBtn) {
         currentButton = null;
       }
     });
+  });
