@@ -191,7 +191,7 @@ h1 {
 #progress-bar {
     height: 100%;
     width: 0%;
-    background-color: rgb(255, 247, 0);
+    background-color: #3bb78f;
     transition: width 0.1s linear;
     display: block;
     position: absolute;

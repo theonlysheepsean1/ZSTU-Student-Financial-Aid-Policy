@@ -62,7 +62,7 @@ h1 {
     cursor:default;
 }
 
-.button-grid {
+.content-button {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: 40px;

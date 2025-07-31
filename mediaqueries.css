@@ -1,11 +1,26 @@
 @media screen and (max-width: 768px) {
 
     /* 缩小 logo 宽度 */
-    .section__pic-container img {
-      width: 60px;
-      height: auto;
-    }
+    .section__pic-container {
+        display: flex;
+        justify-content: center;       /* 水平居中 */
+        align-items: flex-start;       /* 垂直靠上 */
+        padding-top: 30px;             /* 向下推点距离，调节图片偏上的程度 */
+        height: 150px;                 /* 你可以设容器高度，保证图片不会挤压 */
+      }
   
+
+      .section__text {
+        align-self: center;        
+        text-align: center;       
+        margin-top: 80px;
+    }
+
+      .section__text p { /*文本*/
+        font-size: 1.5rem;
+        font-weight: 900;
+    }
+
     /* 调整标题文字大小 */
     .section__text__p1 {
       font-size: 10px;
@@ -22,7 +37,7 @@
     .btn-container {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 40px;
       margin-top: 20px;
     }
   
@@ -43,4 +58,95 @@
       background-position: center;
     }
   }
+
+/* dialect */
+@media screen and (max-width: 768px) {
+
+    /* 让返回图标别那么靠边 */
+    .return-icon {
+      width: 30px;
+      height: auto;
+      margin: 10px;
+    }
   
+    /* 调整标题和描述文字大小 */
+    #dialect h1 {
+      font-size: 1.5rem;
+      text-align: center;
+    }
+  
+    .description {
+      font-size: 1rem;
+      text-align: center;
+      margin:0 10px;
+    }
+  
+    /* 按钮网格布局调整为两列 */
+    .button-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr); /* 两列 */
+      gap: 10px;
+      padding: 10px;
+      justify-items: center;
+      margin-top: 5px;
+    }
+  
+    .button-grid .btn {
+      width: 90%;       /* 宽度撑满列 */
+      font-size: 0.8rem;
+      padding: 2px 2px;
+    }
+
+    #btn11{
+      width: 90%;
+      font-size: 0.7rem;
+      padding: 2px 2px;
+    }
+
+    #btn12{
+        width: 90%;
+        font-size: 0.7rem;
+        padding: 2px 2px;
+      }
+  
+    /* 播放提示文字调整 */
+    .playing-text {
+      font-size: 1rem;
+      text-align: center;
+      margin: 5px 0;
+    }
+  
+    /* 播放器整体间距调整 */
+    .player {
+      padding: 10px;
+      margin-top: 5px;
+    }
+  
+    .player-button{
+        display: flex;
+        border-radius: 20px;
+        width:250px;
+        height:50px;
+        margin-top:5px;
+        margin-left: auto;
+        margin-right: auto;
+        gap:10px;
+    }
+  
+    /* 进度条适配小屏 */
+    #progress-container {
+      width: 100%;
+      height: 8px;
+      background-color: #eee;
+      margin: 10px auto;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+  
+    #progress-bar {
+      height: 100%;
+      background-color: #3bb78f;
+      width: 0%;
+    }
+  }
+    
