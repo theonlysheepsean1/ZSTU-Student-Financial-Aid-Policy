@@ -95,11 +95,11 @@ function updateButtonDisplay(isPlaying) {
 // 播放按钮点击
 playBtn.addEventListener("click", () => {
   if (currentAudio) {
-    currentAudio.currentTime = 0; // 强制从头开始
     currentAudio.play();
     updateButtonDisplay(true);
   }
 });
+
 
 
 // 暂停按钮点击
