@@ -23,6 +23,36 @@ const audioList = [
   document.getElementById("audio14"),
 ];
 
+//标题列表
+const titles = [
+  "国家奖学金",
+  "省政府奖学金",
+  "国家励志奖学金",
+  "学业奖学金",
+  "国家助学金",
+  "校内资助",
+  "社会资助",
+  "校内学生勤工助学",
+  "发展性资助计划",
+  "国家助学贷款",
+  "基层就业学费补偿国家助学贷款代偿",
+  "中央专项彩票公益金教育助学项目滋蕙计划",
+  "服兵役高等学校学生国家教育资助",
+  "学费减免"
+];
+
+//更新标题
+function updateNowPlaying(index) {
+  const label = document.getElementById("now-playing");
+  if (index >= 0 && index < titles.length) {
+    label.textContent = titles[index];
+  } else {
+    label.textContent = "无";
+  }
+}
+
+
+
 // 控制按钮
 const playBtn = document.getElementById("play");
 const pauseBtn = document.getElementById("pause");
@@ -47,7 +77,9 @@ function playAudioAt(index) {
   currentAudio = audioList[index];
   currentAudio.play();
   updateButtonDisplay(true);
+  updateNowPlaying(index); // 👈 添加这句
 }
+
 
 // 更新播放/暂停按钮状态
 function updateButtonDisplay(isPlaying) {
@@ -101,8 +133,9 @@ function toggleAudio(audioId, btnId) {
     return;
   }
 
-  playAudioAt(index);
+  playAudioAt(index); // 里面已经包含 updateNowPlaying()
 }
+
 
 // 播放进度实时更新
 function updateProgress() {

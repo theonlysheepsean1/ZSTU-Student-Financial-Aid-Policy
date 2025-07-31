@@ -79,6 +79,14 @@ h1 {
     color: rgb(0, 0, 0); /*字体颜色*/
 }
 
+.playing-text{
+    font-size: 1.5rem;
+    font-weight: 900; 
+    color: #f8fff0; 
+    letter-spacing: 1px; 
+    cursor:default;
+    margin-top: 5rem;
+}
 
 /* 播放器 */
 #player {
@@ -91,7 +99,7 @@ h1 {
     border-radius: 20px;
     width:500px;
     height:50px;
-    margin-top:130px;
+    margin-top:30px;
     margin-left: auto;
     margin-right: auto;
     gap:10px;
