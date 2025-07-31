@@ -16,6 +16,26 @@ body {
     transition: filter 0.5s ease;
 }
 
+.return-container {
+    position: fixed;
+    top: 20px;
+    left: 40px;
+    z-index: 999;
+  }
+  
+  .return-icon {
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    color:#ffffff
+  }
+  
+  .return-icon:hover {
+    transform: scale(1.1);
+  }
+  
+
 /* 方言页面 */
 #dialect { /*内容*/
     display: column; 
