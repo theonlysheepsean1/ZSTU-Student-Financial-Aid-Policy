@@ -95,10 +95,12 @@ function updateButtonDisplay(isPlaying) {
 // 播放按钮点击
 playBtn.addEventListener("click", () => {
   if (currentAudio) {
+    currentAudio.currentTime = 0; // 强制从头开始
     currentAudio.play();
     updateButtonDisplay(true);
   }
 });
+
 
 // 暂停按钮点击
 pauseBtn.addEventListener("click", () => {
@@ -127,14 +129,10 @@ function toggleAudio(audioId, btnId) {
   const index = audioList.findIndex(a => a.id === audioId);
   if (index === -1) return;
 
-  if (currentAudio === audioList[index] && !currentAudio.paused) {
-    currentAudio.pause();
-    updateButtonDisplay(false);
-    return;
-  }
-
-  playAudioAt(index); // 里面已经包含 updateNowPlaying()
+  // 每次都强制从头播放
+  playAudioAt(index);
 }
+
 
 
 // 播放进度实时更新
