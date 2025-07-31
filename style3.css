@@ -16,6 +16,7 @@ body {
     transition: filter 0.5s ease;
 }
 
+/* 方言页面 */
 #dialect { /*内容*/
     display: column; 
     justify-content: center; /*居中*/
@@ -28,7 +29,7 @@ body {
     text-align: center;
 }
       
-
+/* 方言名称 */
 h1 {
     font-size: 2.5rem;
     font-weight: 900; 
@@ -42,31 +43,132 @@ h1 {
     color: #000000;
     margin-bottom: 30px;
     font-weight: 400;
-    margin-bottom: 3rem;
+    margin-bottom: 1rem;
     cursor:default;
 }
 
-
+/* 选项 */
 .button-grid {
     display: flex;
     gap: 10px;
     max-width: 1000px;
-    margin: auto;
-    margin-top: 50px;
+    margin: 30px auto;
     align-items: center;
 }
 
-.btn{
-    width:auto;
-    height:90px;
+.btn {
+    width: auto;
+    height: 110px;
     border-radius: 1rem; 
-    background: rgb(223, 241, 214); /*背景颜色*/
-    border: rgb(255,255,255) 0.1rem solid;
-    color: rgb(0, 0, 0); /*字体颜色*/
-    cursor:pointer;
+    background: rgb(223, 241, 214); /* 背景颜色 */
+    border: rgb(255, 255, 255) 0.1rem solid;
+    color: rgb(0, 0, 0); /* 字体颜色 */
+    cursor: pointer;
+    font-size: 0.9rem;
+    text-align: center;
+
+    /* 居中关键！ */
+    display: flex;
+    align-items: center;   /* 垂直居中 */
+    justify-content: center; /* 水平居中 */
 }
+
 
 .btn:hover { /*按钮颜色*/
     background: rgb(255, 255, 255); /*背景颜色*/
     color: rgb(0, 0, 0); /*字体颜色*/
 }
+
+
+/* 播放器 */
+#player {
+    width: 300px;
+    margin-top:auto;
+}
+
+.player-button{
+    display: flex;
+    border-radius: 20px;
+    width:500px;
+    height:50px;
+    margin-top:130px;
+    margin-left: auto;
+    margin-right: auto;
+    gap:10px;
+}
+
+
+#play{
+    background-color: rgb(92, 255, 203);
+    border-radius: 20px;
+    width:150px;
+    height:50px;
+    margin:auto;
+    border: rgb(211, 250, 249) 0.1rem solid;
+    color:#ffffff;
+    font-size:20px;
+    margin:auto;
+}
+
+#pause{
+    display: none;
+    background-color: rgb(92, 255, 203);
+    border-radius: 20px;
+    width:150px;
+    height:50px;
+    margin:auto;
+    border: rgb(211, 250, 249) 0.1rem solid;
+    color:#ffffff;
+    font-size:20px;
+    margin:auto;
+}
+
+#prev{
+    background-color: rgb(229, 255, 247);
+    border: rgb(211, 250, 249) 0.1rem solid;
+    border-radius: 20px;
+    width:100px;
+    height:50px;
+    color:rgb(92, 255, 203);
+    font-size:20px;
+    margin:auto;
+}
+
+#next{
+    background-color: rgb(229, 255, 247);
+    border: rgb(211, 250, 249) 0.1rem solid;
+    border-radius: 20px;
+    width:100px;
+    height:50px;
+    color:rgb(92, 255, 203);
+    font-size:20px;
+    margin:auto;
+}
+
+#progress-container {
+    width: 80%;
+    height: 8px;
+    background-color: #ffffff;
+    border-radius: 4px;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background-color: rgb(255, 247, 0);
+    transition: width 0.1s linear;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+button {
+    padding: 5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
