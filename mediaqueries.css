@@ -38,7 +38,7 @@
       display: flex;
       align-items: center;
       gap: 40px;
-      margin-top: 20px;
+      margin-top: 30px;
     }
   
     .btn {
@@ -62,11 +62,17 @@
 /* dialect */
 @media screen and (max-width: 768px) {
 
+    .return-container {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        z-index: 999;
+      }
+
     /* 让返回图标别那么靠边 */
     .return-icon {
       width: 30px;
       height: auto;
-      margin: 10px;
     }
   
     /* 调整标题和描述文字大小 */
