@@ -10,6 +10,17 @@ const audioList = [
   document.getElementById("audio1"),
   document.getElementById("audio2"),
   document.getElementById("audio3"),
+  document.getElementById("audio4"),
+  document.getElementById("audio5"),
+  document.getElementById("audio6"),
+  document.getElementById("audio7"),
+  document.getElementById("audio8"),
+  document.getElementById("audio9"),
+  document.getElementById("audio10"),
+  document.getElementById("audio11"),
+  document.getElementById("audio12"),
+  document.getElementById("audio13"),
+  document.getElementById("audio14"),
 ];
 
 // 控制按钮
