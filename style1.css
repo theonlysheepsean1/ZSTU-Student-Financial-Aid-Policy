@@ -19,17 +19,21 @@
     pointer-events: none;
 }
 
-.background-pic { /*背景图片*/
-    position: absolute;
-    inset: 0;
+.background-pic {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
     background: linear-gradient(90deg, #d5fc7b, #b2f2e3);
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-    z-index: 1;
+    z-index: -1;
     filter: brightness(0.8) blur(3px);
     transition: filter 0.5s ease;
-}
+  }
+  
+  
 
 #profile { /*个人信息*/
     display: flex; /*弹性布局*/
