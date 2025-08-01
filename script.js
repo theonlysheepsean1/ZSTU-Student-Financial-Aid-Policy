@@ -77,7 +77,7 @@ function playAudioAt(index) {
   currentAudio = audioList[index];
   currentAudio.play();
   updateButtonDisplay(true);
-  updateNowPlaying(index); // 👈 添加这句
+  updateNowPlaying(index);
 }
 
 
@@ -124,7 +124,7 @@ nextBtn.addEventListener("click", () => {
   }
 });
 
-// 上方按钮点击播放对应音频（如：国家奖学金等按钮）
+// 上方按钮点击播放对应音频
 function toggleAudio(audioId, btnId) {
   const index = audioList.findIndex(a => a.id === audioId);
   if (index === -1) return;
